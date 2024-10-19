@@ -3,7 +3,7 @@ mod types;
 use types::*;
 
 fn main() {
-    println!("Occlum /dev/sgx IOCTL codes:");
+    println!("Occlum /dev/sgx IOCTL codes in hex:");
 
     println!("SGX_CMD_NUM_IS_EDMM_SUPPORTED            {:x}", SGX_CMD_NUM_IS_EDMM_SUPPORTED);
     println!("SGX_CMD_NUM_GET_EPID_GROUP_ID            {:x}", SGX_CMD_NUM_GET_EPID_GROUP_ID);
